@@ -1,0 +1,17 @@
+# Node.js dependencies and logs - Ignore installed npm packages and debug logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables - Prevent API keys and passwords from leaking
+.env
+.env.local
+
+# OS system files - Ignore hidden thumbnail and folder cache files (Windows/macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE local settings - Ignore local editor preferences
+.vscode/
