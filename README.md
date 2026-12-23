@@ -13,7 +13,8 @@
 
 | # | Module | Status | Key Concepts | Folder |
 | --- | --- | :---: | --- | --- |
-| 01 | **Introduction to Node.js** | 🚧 In progress | - | [Access](./01-introduction-nodejs/README.md) |
+| 01 | **Introduction to Node.js** | ✅ Done | CLI execution flags (`-v`, `-e`, `-p`) and interactive REPL shell | [`01-introduction-nodejs`](./01-introduction-nodejs/README.md) |
+
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
